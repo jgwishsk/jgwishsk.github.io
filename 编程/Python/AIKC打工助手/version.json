@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "name": "v1.0",
+  "released": "2027-01-01",
+  "notes": "首个带版本号的正式版：根目录 3 个入口改为 exe 本体；修复多开抢浏览器导致的 Edge 崩溃；面板新增「检查更新」可一键下载覆盖升级（保留密码与登录缓存）；自带 Python 运行环境，换机免安装。",
+  "package_url": "https://github.com/jgwishsk/jgwishsk.github.io/releases/download/v1.0/AIKC-Dagong-v1.0.zip",
+  "page_url": "https://jgwishsk.github.io/编程/Python/AIKC打工助手/"
+}
