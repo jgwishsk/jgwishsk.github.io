@@ -11,7 +11,7 @@
     background: linear-gradient(160deg, #eef3fb 0%, #f7f9fc 55%, #eef7f1 100%);
     color: #1f2733; min-height: 100vh; line-height: 1.7;
   }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 40px 20px 64px; }
   .card {
     background: #fff; border-radius: 18px; padding: 34px 34px 30px;
     box-shadow: 0 12px 40px rgba(40, 70, 120, .10);
@@ -22,28 +22,35 @@
     padding: 3px 12px; margin-bottom: 14px;
   }
   h1 { font-size: 28px; margin-bottom: 8px; letter-spacing: .5px; }
-  .sub { color: #66717f; font-size: 15px; margin-bottom: 24px; }
-  .dl {
-    display: flex; flex-wrap: wrap; gap: 14px; align-items: center;
-    margin: 22px 0 8px;
-  }
+  .sub { color: #66717f; font-size: 15px; margin-bottom: 22px; }
+  .dl { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 18px 0 6px; }
   .btn {
     display: inline-block; text-decoration: none; text-align: center;
-    background: linear-gradient(135deg, #2f7cf6, #1c6ad8);
-    color: #fff; font-size: 17px; font-weight: 700;
-    padding: 14px 34px; border-radius: 12px;
-    box-shadow: 0 8px 20px rgba(28, 106, 216, .32);
-    transition: transform .08s ease, box-shadow .2s ease;
+    color: #fff; font-size: 16px; font-weight: 700;
+    padding: 13px 28px; border-radius: 12px; transition: transform .08s ease, box-shadow .2s ease;
   }
-  .btn:hover { transform: translateY(-1px); box-shadow: 0 10px 24px rgba(28,106,216,.4); }
-  .meta { color: #8a94a3; font-size: 13px; }
-  h2 { font-size: 18px; margin: 30px 0 12px; padding-left: 10px; border-left: 4px solid #2f7cf6; }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-main {
+    background: linear-gradient(135deg, #2f7cf6, #1c6ad8);
+    box-shadow: 0 8px 20px rgba(28, 106, 216, .32);
+  }
+  .btn-ghost {
+    background: #eef2f8; color: #2b3645; box-shadow: none; font-size: 14px; padding: 11px 20px;
+  }
+  .btn-rar { background: #f1f8f3; color: #1a7f43; font-size: 14px; padding: 11px 20px; }
+  .meta { color: #8a94a3; font-size: 13px; margin: 4px 0 2px; }
+  h2 { font-size: 18px; margin: 28px 0 12px; padding-left: 10px; border-left: 4px solid #2f7cf6; }
   ol, ul { padding-left: 24px; }
   li { margin: 7px 0; font-size: 15px; color: #333d4a; }
   .note {
     background: #f6f9ff; border: 1px solid #e1ecff; border-radius: 12px;
     padding: 14px 16px; font-size: 14px; color: #44506a; margin-top: 14px;
   }
+  .hash {
+    margin-top: 14px; font-size: 12px; color: #8a94a3; word-break: break-all;
+    background: #f7f9fc; border-radius: 8px; padding: 8px 12px;
+  }
+  .hash code { font-family: Consolas, "Courier New", monospace; }
   .ok { color: #1a9e54; font-weight: 700; }
   code {
     background: #eef2f8; border-radius: 5px; padding: 1px 7px;
@@ -55,29 +62,35 @@
 <body>
 <div class="wrap">
   <div class="card">
-    <span class="badge">最新版本 v1.0</span>
+    <span class="badge">最新版本 v1.0.1</span>
     <h1>AIKC 打工助手</h1>
     <p class="sub">静默挂机 · 自适应等待 · 一键更新 · 自带运行环境，换机免装 Python</p>
 
     <div class="dl">
-      <a class="btn" href="https://github.com/jgwishsk/jgwishsk.github.io/releases/download/v1.0/AIKC-Dagong-v1.0.zip" rel="noopener">下载 v1.0 安装包</a>
-      <span class="meta">ZIP 约 59 MB · 2027-01-01</span>
+      <a class="btn btn-main" href="https://gh-proxy.com/https://github.com/jgwishsk/jgwishsk.github.io/releases/download/v1.0.1/AIKC-Dagong-v1.0.1.zip" rel="noopener">国内加速下载 ZIP（44.6 MB）</a>
+      <a class="btn btn-ghost" href="https://github.com/jgwishsk/jgwishsk.github.io/releases/download/v1.0.1/AIKC-Dagong-v1.0.1.zip" rel="noopener">GitHub 直连</a>
+      <a class="btn btn-rar" href="https://gh-proxy.com/https://github.com/jgwishsk/jgwishsk.github.io/releases/download/v1.0.1/AIKC-Dagong-v1.0.1.rar" rel="noopener">RAR 极限包 36 MB（需 WinRAR）</a>
     </div>
-    <p class="meta">如果按钮下载很慢，也可以在 U 盘或本地安装包里直接安装，内容一致。</p>
+    <p class="meta">ZIP 可直接右键解压，也用于软件内「检查更新」自动升级；RAR 更小但需自行安装解压软件，不能用于自动更新。</p>
+
+    <div class="hash">
+      ZIP SHA256：<code>a1bbae0917cbedea29ca79ec74d696377e9690b6edad2d6d7c232668b7f6a88a</code><br>
+      RAR SHA256：<code>812747af3684e2d38046f3beef34d10d77b9b0cf3d263370c749f02b2107f15a</code>
+    </div>
 
     <h2>安装步骤</h2>
     <ol>
-      <li>下载后解压，进入 <code>AIKC打工助手</code> 文件夹。</li>
+      <li>下载 ZIP 后解压，进入 <code>AIKC打工助手</code> 文件夹（RAR 需先用 WinRAR 解压）。</li>
       <li>双击 <code>AIKC打工助手安装程序.exe</code>，选择安装位置后点「开始安装」。</li>
-      <li>装完根目录只有 3 个入口：<b>① 开始打工</b>、<b>② 开机自启设置</b>、<b>③ 使用说明</b>，都是 exe 本体，不是快捷方式。</li>
+      <li>装完根目录只有 3 个 exe 入口：<b>① 开始打工</b>、<b>② 开机自启设置</b>、<b>③ 使用说明</b>，不是快捷方式。</li>
       <li>双击「① 开始打工」，确认账号密码后点开始即可；后台静默运行，不弹黑窗。</li>
     </ol>
 
     <h2>怎么更新</h2>
     <ul>
       <li>打开「① 开始打工」面板，点底部 <b>检查更新</b>。</li>
-      <li>已是最新版会直接提示；发现新版会询问是否下载。</li>
-      <li>确认后安装包自动下载到桌面并打开安装器，点「开始安装」即可覆盖升级。</li>
+      <li>已是最新版会直接提示；发现新版会询问是否下载，自动走国内加速源并校验 SHA256。</li>
+      <li>下完自动打开安装器，点「开始安装」即可覆盖升级。</li>
       <li class="ok">升级会保留密码、二级密码、配置和浏览器登录缓存，不用重新登录。</li>
     </ul>
 
