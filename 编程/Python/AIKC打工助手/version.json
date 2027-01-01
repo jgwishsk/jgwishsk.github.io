@@ -1,8 +1,15 @@
 {
-  "version": "1.0.0",
-  "name": "v1.0",
+  "version": "1.0.1",
+  "name": "v1.0.1",
   "released": "2027-01-01",
-  "notes": "首个带版本号的正式版：根目录 3 个入口改为 exe 本体；修复多开抢浏览器导致的 Edge 崩溃；面板新增「检查更新」可一键下载覆盖升级（保留密码与登录缓存）；自带 Python 运行环境，换机免安装。",
-  "package_url": "https://github.com/jgwishsk/jgwishsk.github.io/releases/download/v1.0/AIKC-Dagong-v1.0.zip",
+  "notes": "安装包大幅瘦身（zip 58.8→44.6MB，另有 36MB RAR）；检查更新支持国内加速镜像自动切换，并增加 SHA256 校验防止下载损坏。升级仍保留密码、二级密码和登录缓存。",
+  "package_url": "https://gh-proxy.com/https://github.com/jgwishsk/jgwishsk.github.io/releases/download/v1.0.1/AIKC-Dagong-v1.0.1.zip",
+  "package_urls": [
+    "https://gh-proxy.com/https://github.com/jgwishsk/jgwishsk.github.io/releases/download/v1.0.1/AIKC-Dagong-v1.0.1.zip",
+    "https://github.com/jgwishsk/jgwishsk.github.io/releases/download/v1.0.1/AIKC-Dagong-v1.0.1.zip"
+  ],
+  "sha256": "a1bbae0917cbedea29ca79ec74d696377e9690b6edad2d6d7c232668b7f6a88a",
+  "rar_url": "https://gh-proxy.com/https://github.com/jgwishsk/jgwishsk.github.io/releases/download/v1.0.1/AIKC-Dagong-v1.0.1.rar",
+  "rar_sha256": "812747af3684e2d38046f3beef34d10d77b9b0cf3d263370c749f02b2107f15a",
   "page_url": "https://jgwishsk.github.io/编程/Python/AIKC打工助手/"
 }
